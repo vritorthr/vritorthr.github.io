@@ -1,0 +1,726 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>资源先锋影_高清影视资源站_在线观看先锋</title>
+<meta name="description" content="资源先锋影是专注高清影视资源的先锋平台，提供海量电影剧集在线观看服务，片源更新迅速、分类清晰、支持多端流畅播放。">
+<meta name="keywords" content="资源先锋影,高清影视资源,在线观看,电影剧集,资源站">
+<meta name="author" content="资源先锋影">
+<meta property="og:title" content="资源先锋影_高清影视资源站_在线观看先锋">
+<meta property="og:description" content="资源先锋影专注高清影视资源，更新迅速、分类清晰、多端流畅播放。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#134a9c;
+  --brand-light:#e8f1ff;
+  --accent:#ff6b3d;
+  --ink:#16202e;
+  --ink-soft:#4a5a70;
+  --line:#dfe6f0;
+  --bg:#f6f9fe;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,32,46,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:1.55rem}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.2rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.45rem;white-space:nowrap;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem}
+nav.main-nav a{
+  display:block;padding:.45rem .85rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a.active{background:var(--brand-light);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.35rem .6rem;font-size:1.1rem;cursor:pointer;color:var(--ink);
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(140deg,#0f3d8a 0%,#1f6feb 55%,#4aa0ff 100%);
+  color:#fff;padding:4rem 0 3.5rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+  border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.22),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:2.35rem;margin-bottom:.5rem;letter-spacing:1px}
+.hero .lead{font-size:1.03rem;color:#e4efff;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-block;padding:.65rem 1.35rem;border-radius:999px;font-weight:700;
+  border:0;cursor:pointer;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#ff5a26;color:#fff;transform:translateY(-2px);box-shadow:0 8px 18px rgba(255,107,61,.35)}
+.btn-ghost{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.28);color:#fff}
+.hero-figure{
+  aspect-ratio:4/3;border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,20,60,.35);
+  transform:rotate(.6deg);transition:transform .4s;
+}
+.hero-figure:hover{transform:rotate(0) scale(1.02)}
+.hero-figure img{height:100%;object-fit:cover;width:100%}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:-2rem 0 0;position:relative;z-index:2}
+.stat{
+  background:var(--card);border-radius:var(--radius);padding:1.1rem;text-align:center;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.stat span{font-size:.84rem;color:var(--ink-soft)}
+
+/* section */
+section{padding:3.4rem 0}
+.section-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem}
+.section-head p{color:var(--ink-soft);margin:0;max-width:62ch}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:.4rem}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.search-box{display:flex;flex:1 1 260px;max-width:420px;position:relative}
+.search-box input{
+  width:100%;padding:.6rem 1rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.15)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.35rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-hint{font-size:.85rem;color:var(--ink-soft);min-height:1.2em;margin-bottom:.6rem}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(22,32,46,.14);border-color:#c8dbff}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#dde7f7}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-tag{
+  font-size:.74rem;font-weight:800;color:var(--brand-dark);background:var(--brand-light);
+  padding:.15rem .55rem;border-radius:6px;align-self:flex-start;margin-bottom:.5rem;
+}
+.card h3{margin:0 0 .4rem;font-size:1.05rem}
+.card p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.9rem;flex:1}
+.card-actions{display:flex;align-items:center;gap:.6rem;font-size:.85rem}
+.icon-btn{
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#ffece5;border-color:var(--accent);color:#c8410f}
+.icon-btn.saved{background:#e7f5ea;border-color:#2e9d54;color:#1f7a40}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.5rem 0}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.feature-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75rem .95rem;
+  font-size:.93rem;color:var(--ink-soft);border-left:4px solid var(--brand);
+}
+.feature-list li strong{color:var(--ink)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);
+  position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s);position:absolute;top:-14px;left:1.1rem;
+  width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step h3{margin-top:.5rem;font-size:1rem}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q .arrow{transition:transform .25s;color:var(--brand)}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-soft);padding:.2rem 0 1rem;margin:0}
+.faq-item.open .faq-a{max-height:340px}
+
+/* newsletter / cta */
+.cta-band{
+  background:linear-gradient(135deg,#134a9c,#1f6feb);color:#fff;border-radius:20px;
+  padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin-bottom:.4rem}
+.cta-band p{color:#dce9ff;margin:0}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;padding:.65rem 1rem;border-radius:999px;border:0;font-size:.95rem;
+}
+.cta-form input:focus{outline:3px solid var(--accent)}
+
+/* footer */
+.site-footer{background:#0e1726;color:#a9b6c9;padding:2.6rem 0 1.4rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+.site-footer a{color:#a9b6c9}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.83rem;
+}
+
+/* toast & backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16202e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:all .3s;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero h1{font-size:2rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4vw;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column}
+  .card-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr;margin:-1.4rem 0 0}
+  .hero{padding:2.6rem 0 2.6rem}
+  .hero h1{font-size:1.7rem}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.6rem}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="资源先锋影首页"><span class="dot"></span>资源先锋影</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#library">资源片库</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#guide">使用方法</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>资源先锋影，高清影视资源的先锋聚合平台</h1>
+        <p class="lead">资源先锋影专注于电影、剧集、纪录片等高清影视资源的整理与呈现。片源更新迅速，分类清晰，支持多端流畅播放，让你在繁忙生活中随时找到想看的作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览精选资源</a>
+          <a class="btn btn-ghost" href="#guide">查看使用方法</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="资源先锋影首页展示的影院级银幕画面与观众席">
+      </figure>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats">
+      <div class="stat"><b>38,000+</b><span>在线影视资源</span></div>
+      <div class="stat"><b>4K</b><span>超清播放支持</span></div>
+      <div class="stat"><b>12</b><span>内容分类频道</span></div>
+      <div class="stat"><b>24h</b><span>更新响应周期</span></div>
+    </div>
+  </div>
+
+  <section id="library">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Library</span>
+          <h2>资源先锋影片库精选</h2>
+          <p>资源先锋影按题材、区域与更新时间进行科学分类，帮助观众快速定位目标影片。以下为近期关注度较高的推荐条目，可通过标签或关键词实时筛选。</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片名、题材或关键词…" aria-label="搜索影视资源">
+        </div>
+        <div class="tags" id="tagFilters" role="group" aria-label="分类筛选">
+          <button class="tag active" data-tag="all">全部</button>
+          <button class="tag" data-tag="科幻">科幻</button>
+          <button class="tag" data-tag="悬疑">悬疑</button>
+          <button class="tag" data-tag="纪实">纪实</button>
+          <button class="tag" data-tag="剧集">剧集</button>
+          <button class="tag" data-tag="动画">动画</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite"></p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tag="科幻">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="资源先锋影科幻片《星际航线》中的太空与星云画面"></div>
+          <div class="card-body">
+            <span class="card-tag">科幻</span>
+            <h3>星际航线</h3>
+            <p>一次跨越星系的探索任务，在资源先锋影中呈现完整4K画质版本，适合喜欢硬核科幻的观众。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="128">♡ 128</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=800&q=70" alt="资源先锋影悬疑片《雾中回声》中的夜间城市灯光画面"></div>
+          <div class="card-body">
+            <span class="card-tag">悬疑</span>
+            <h3>雾中回声</h3>
+            <p>层层反转的都市推理故事，节奏紧凑，资源先锋影已整理多条清晰度线路便于选择。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="96">♡ 96</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪实">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="资源先锋影纪录片《山河纪行》中的山谷与云雾风景"></div>
+          <div class="card-body">
+            <span class="card-tag">纪实</span>
+            <h3>山河纪行</h3>
+            <p>跟拍三支摄影队走遍高原与海岸，记录真实地貌与人文，资源先锋影提供完整系列。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="74">♡ 74</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="资源先锋影剧集《长街旧事》中的城市街景与人物剪影"></div>
+          <div class="card-body">
+            <span class="card-tag">剧集</span>
+            <h3>长街旧事</h3>
+            <p>四十年城市变迁的家庭群像剧，资源先锋影按集归档，切换播放线路无需等待。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="152">♡ 152</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70" alt="资源先锋影动画片《纸上王国》中的彩色插画场景"></div>
+          <div class="card-body">
+            <span class="card-tag">动画</span>
+            <h3>纸上王国</h3>
+            <p>手绘风格冒险故事，画面细腻温暖，资源先锋影提供适合全家观看的国语版本。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="68">♡ 68</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="资源先锋影科幻纪录片《蓝色星球档案》中的地球与太空画面"></div>
+          <div class="card-body">
+            <span class="card-tag">科幻</span>
+            <h3>蓝色星球档案</h3>
+            <p>以科学视角解读海洋与大气，资源先锋影收录多语言字幕版本，适合学习与收藏。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="83">♡ 83</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Features</span>
+          <h2>为什么选择资源先锋影</h2>
+          <p>资源先锋影在片源整理、播放体验与信息呈现之间保持平衡，既重视内容数量，也关注每一次打开页面的实际感受。</p>
+        </div>
+      </div>
+      <div class="split">
+        <div>
+          <h3>片源更新与分类并重</h3>
+          <p>资源先锋影采用每日更新的机制，对新上映作品与经典老片同步维护。每个条目都配有清晰的题材标签、年份与画质说明，观众不必在杂乱链接中反复查找，进入页面即可看到完整信息。分类频道覆盖电影、剧集、动画、纪实等多个方向，让不同口味的观众都能快速建立自己的观看清单。</p>
+          <p>在资源先锋影的检索系统里，既可以按关键词定位片名，也可以按标签浏览同类型作品，筛选结果会即时反馈，减少了无效点击与等待时间。</p>
+          <ul class="feature-list">
+            <li><strong>多线路切换：</strong>同一部资源提供备用播放线路，网络波动时可自行选择更顺畅的一条。</li>
+            <li><strong>画质清晰标注：</strong>资源先锋影对高清与超清版本分别标明，方便按带宽选择。</li>
+            <li><strong>移动端自适应：</strong>页面在手机与平板自动重排，播放区域与文字保持合适比例。</li>
+            <li><strong>收藏与点赞：</strong>喜爱的作品一键留存，形成个人化的资源先锋观看记录。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="资源先锋影播放界面与多设备观看场景展示">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Guide</span>
+          <h2>资源先锋影使用三步</h2>
+          <p>无论第一次使用还是经常浏览，资源先锋影都把入口保持在同一位置，减少学习成本。</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选择频道或搜索</h3>
+          <p>进入资源先锋影后，可直接点击顶部片库标签，或在搜索框输入片名与题材关键词，系统会即时过滤出相关条目。</p>
+        </div>
+        <div class="step">
+          <h3>查看条目详情</h3>
+          <p>每张卡片都展示题材、简介与互动按钮。资源先锋影建议先阅读简介确认内容取向，再进入详情页选择画质与线路。</p>
+        </div>
+        <div class="step">
+          <h3>添加收藏并观看</h3>
+          <p>点击收藏即可把作品固定在个人清单，观看时可随时切换线路；遇到喜欢的资源先锋影条目，也可以用点赞记录你的偏好。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">News</span>
+          <h2>资源先锋影近期动态</h2>
+          <p>资源先锋影以季度为单位整理片库变动与热门方向，帮助观众了解近期值得关注的内容趋势。</p>
+        </div>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=70" alt="资源先锋影近期的影视资源更新与播放设备展示">
+        </figure>
+        <div>
+          <h3>片库结构调整与体验优化</h3>
+          <p>资源先锋影近期对片库做了整体梳理，将原本分散的剧集条目按季与集重新归档，同时补充了画质说明与语言标记。对于长期使用资源先锋影的老用户来说，检索路径更短，找到完整系列的概率明显提升。</p>
+          <h3>新增纪录片与动画专区</h3>
+          <p>针对家庭观众与学习型观众的需求，资源先锋影扩充了纪实与动画两个频道，收录自然、历史、手绘等方向的资源。所有条目均与主站保持一致的信息展示方式，方便在同一界面内完成筛选。</p>
+          <h3>播放线路稳定性提升</h3>
+          <p>资源先锋影持续对播放线路进行巡检与调整，低峰时段优先保障超清线路可用，高峰期则自动提示备用线路，尽量减少卡顿带来的中断感。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2>关于资源先锋影的常见问答</h2>
+          <p>以下问题来自观众的真实关注点，围绕资源划分、播放方式与页面使用整理而成。</p>
+        </div>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">资源先锋影的片源是如何分类的？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>资源先锋影以题材为主要维度，将内容划分为电影、剧集、动画、纪实等频道，并在频道内继续按年份与画质标注。这样的层级让观众先确定喜欢的类型，再缩小到具体条目，查找过程更顺畅。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同一部资源有多个播放线路？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>不同观众的带宽与网络环境存在差异，资源先锋影为热门条目准备多条线路以提升成功率。当主线路加载缓慢时，切换备用线路通常能获得更稳定的观看体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞的数据会保存吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>资源先锋影的收藏与点赞状态会在当前设备保留，方便你下次打开页面时快速回到关注的作品。对于近期观看频繁的条目，建议同时使用收藏功能固定位置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机端使用资源先锋影需要注意什么？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>页面已针对小屏幕做了自适应排版，导航会折叠为菜单按钮，卡片改为单列展示。观看时建议使用 Wi-Fi 网络，并在设置中开启横屏，以获得更舒适的播放比例。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>订阅资源先锋影更新提醒</h2>
+          <p>留下联系方式，第一时间获取片库更新与热门资源推荐，不错过想看的新内容。</p>
+        </div>
+        <form class="cta-form" id="ctaForm">
+          <input type="email" placeholder="输入你的邮箱" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>资源先锋影</h3>
+        <p style="font-size:.9rem">资源先锋影是专注高清影视资源的先锋聚合平台，持续整理电影、剧集、动画与纪实内容，为不同观众提供清晰、快捷的浏览方式。</p>
+      </div>
+      <div>
+        <h3>频道导航</h3>
+        <ul>
+          <li><a href="#library">资源片库</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#guide">使用方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门题材</h3>
+        <ul>
+          <li><a href="#library">科幻影片</a></li>
+          <li><a href="#library">悬疑剧集</a></li>
+          <li><a href="#library">纪实作品</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#news">近期动态</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 资源先锋影 · 高清影视资源平台</span>
+      <span>关键词导航：资源先锋影 高清影视资源 在线观看</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "资源先锋影",
+  "url": "https://www.ziyuanxianfengying.example/",
+  "description": "资源先锋影是专注高清影视资源的先锋平台，提供海量电影剧集在线观看服务。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.ziyuanxianfengying.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){toast.classList.remove('show');}, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#tagFilters .tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var hint = document.getElementById('filterHint');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagMatch = currentTag === 'all' || card.dataset.tag === currentTag;
+      var text = card.innerText.toLowerCase();
+      var qMatch = !q || text.indexOf(q) !== -1;
+      var ok = tagMatch && qMatch;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    if(q || currentTag !== 'all'){
+      hint.textContent = '筛选结果：共 ' + visible + ' 条资源' + (q ? '（关键词：' + q + '）' : '');
+    } else {
+      hint.textContent = '';
+    }
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.dataset.count,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n = n - 1;
+        btn.textContent = '♡ ' + n;
+      } else {
+        btn.classList.add('liked');
+        n = n + 1;
+        btn.textContent = '♥ ' + n;
+        showToast('已为《资源先锋影》条目点赞');
+      }
+      btn.dataset.count = n;
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var ctaForm = document.getElementById('ctaForm');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    ctaForm.reset();
+    showToast('订阅成功，资源先锋影更新将发送至你的邮箱');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
